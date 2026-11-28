@@ -1,0 +1,25 @@
+Lab 11 - Mohammad Kourani
+
+Windows: Windows Installer MSI built using WiX Toolset 3.14.1 and C# compiler.
+Final installer installation returned exit status 0.
+Application registered as Hello World - Mohammad Kourani, version 1.0.0.
+Installed executable prints Hello, World from Mohammad_Kourani!
+Help/version options pass; unknown argument exits 1.
+README and user guide are installed in the docs directory.
+
+Linux: Ubuntu 24.04 (WSL), amd64; GCC 13; dpkg-deb.
+DEB built with root-owned payload and 0755 directories / executable.
+Installation through dpkg -i succeeded; dpkg -l reports ii (installed).
+Installed executable prints Hello, World from Mohammad_Kourani!
+Help/version options pass; unknown argument exits 1.
+README and user guide are installed in /usr/share/doc/helloworld-mohammad-kourani.
+
+Evidence:
+01-windows-installed.jpg: native Programs and Features screenshot.
+02-wix-build.png: view of captured WiX and verification output.
+03-debian-build-install.png: view of captured Debian command output.
+04-msi-setup.jpg: native Windows Installer setup wizard screenshot.
+05-debian-terminal.gif: replay of actual PTY output during build, install and run.
+06-debian-build.png and 07-debian-installed-execution.png: frames from that recording.
+08-windows-terminal.gif: replay of actual Windows commands captured through WSL PTY.
+Terminal event recordings (.cast) and plain logs are also included.

@@ -1,0 +1,23 @@
+dpkg-deb: building package 'helloworld-mohammad-kourani' in 'dist/helloworld_Mohammad_Kourani.deb'.
+ new Debian package, version 2.0.
+ size 5124 bytes: control archive=323 bytes.
+     311 bytes,     9 lines      control
+ Package: helloworld-mohammad-kourani
+ Version: 1.0.0
+ Section: utils
+ Priority: optional
+ Architecture: amd64
+ Maintainer: Mohammad Kourani <mak156@mail.aub.edu>
+ Depends: libc6 (>= 2.34)
+ Description: Hello World application by Mohammad Kourani
+  A small C console application packaged with its README and user guide.
+drwxr-xr-x root/root         0 2026-11-28 14:48 ./
+drwxr-xr-x root/root         0 2026-11-28 14:48 ./usr/
+drwxr-xr-x root/root         0 2026-11-28 14:48 ./usr/local/
+drwxr-xr-x root/root         0 2026-11-28 14:48 ./usr/local/bin/
+-rwxr-xr-x root/root     16096 2026-11-28 14:48 ./usr/local/bin/helloworld
+drwxr-xr-x root/root         0 2026-11-28 14:48 ./usr/share/
+drwxr-xr-x root/root         0 2026-11-28 14:48 ./usr/share/doc/
+drwxr-xr-x root/root         0 2026-11-28 14:48 ./usr/share/doc/helloworld-mohammad-kourani/
+-rw-r--r-- root/root      3867 2026-11-28 14:48 ./usr/share/doc/helloworld-mohammad-kourani/README.md
+-rw-r--r-- root/root       799 2026-11-28 14:48 ./usr/share/doc/helloworld-mohammad-kourani/user_guide.txt

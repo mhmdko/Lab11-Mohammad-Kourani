@@ -1,0 +1,4 @@
+WiX candle.exe: compiling packaging\windows\Product.wxs
+Product.wxs
+WiX light.exe: linking dist\helloworld_Mohammad_Kourani.msi
+MSI build completed successfully.

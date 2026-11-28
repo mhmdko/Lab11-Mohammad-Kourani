@@ -1,0 +1,21 @@
+Hello World - Mohammad Kourani (1.0.0)
+
+WINDOWS
+Double-click dist/helloworld_Mohammad_Kourani.msi and follow the installer.
+Files are installed for the current user under:
+%LOCALAPPDATA%\Programs\HelloWorld_Mohammad_Kourani
+Open PowerShell and run:
+& "$env:LOCALAPPDATA\Programs\HelloWorld_Mohammad_Kourani\helloworld.exe"
+The Windows executable targets .NET Framework 4, provided on this Windows system.
+Uninstall using Control Panel > Programs and Features.
+
+DEBIAN / UBUNTU amd64
+sudo dpkg -i dist/helloworld_Mohammad_Kourani.deb
+helloworld
+helloworld --help
+helloworld --version
+sudo dpkg -r helloworld-mohammad-kourani
+
+Expected greeting: Hello, World from Mohammad_Kourani!
+Invalid arguments return status 1; normal/help/version return status 0.
+Documentation is installed with both packages.

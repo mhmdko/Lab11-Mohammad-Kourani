@@ -1,0 +1,9 @@
+Package: helloworld-mohammad-kourani
+Version: 1.0.0
+Section: utils
+Priority: optional
+Architecture: amd64
+Maintainer: Mohammad Kourani <mak156@mail.aub.edu>
+Depends: libc6 (>= 2.34)
+Description: Hello World application by Mohammad Kourani
+ A small C console application packaged with its README and user guide.

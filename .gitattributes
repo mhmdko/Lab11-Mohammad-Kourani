@@ -1,0 +1,10 @@
+* text=auto
+*.sh text eol=lf
+packaging/debian/control text eol=lf
+*.cast text eol=lf
+*.msi binary
+*.deb binary
+*.zip binary
+*.gif binary
+*.png binary
+*.jpg binary

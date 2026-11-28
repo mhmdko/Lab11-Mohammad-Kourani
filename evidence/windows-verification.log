@@ -1,0 +1,13 @@
+Windows installed application verification
+Hello, World from Mohammad_Kourani!
+Usage: helloworld.exe [--help | --version]
+Prints a greeting from Mohammad Kourani.
+helloworld 1.0.0
+Unknown argument. Use --help for usage.
+
+DisplayName    : Hello World - Mohammad Kourani
+DisplayVersion : 1.0.0
+Publisher      : Mohammad Kourani
+PSChildName    : {83BA5967-580D-4750-82B9-BA798D5E867D}
+
+Windows greeting, options, error exit status and documentation: PASS

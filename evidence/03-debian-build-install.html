@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><meta charset="utf-8"><title>Ubuntu DEB build, installation and execution</title><style>body{margin:30px;background:#f8fafc;color:#102136;font:16px Segoe UI}h1{font-size:26px;margin:0 0 8px}p{margin:0 0 18px}pre{white-space:pre-wrap;background:#152238;color:#eff6ff;padding:24px;border-radius:8px;font:16px Consolas;line-height:1.5}</style><h1>Ubuntu DEB build, installation and execution</h1><p>Mohammad Kourani | Lab 11 | Recorded command output</p><pre>$ bash scripts/build-deb.sh
+dpkg-deb: building package &#x27;helloworld-mohammad-kourani&#x27; in &#x27;dist/helloworld_Mohammad_Kourani.deb&#x27;.
+ new Debian package, version 2.0.
+ size 5128 bytes: control archive=324 bytes.
+     311 bytes,     9 lines      control
+ Package: helloworld-mohammad-kourani
+ Version: 1.0.0
+ Section: utils
+ Priority: optional
+ Architecture: amd64
+ Maintainer: Mohammad Kourani &lt;mak156@mail.aub.edu&gt;
+ Depends: libc6 (&gt;= 2.34)
+ Description: Hello World application by Mohammad Kourani
+  A small C console application packaged with its README and user guide.
+drwxr-xr-x root/root         0 2026-11-28 14:53 ./
+drwxr-xr-x root/root         0 2026-11-28 14:53 ./usr/
+drwxr-xr-x root/root         0 2026-11-28 14:53 ./usr/local/
+drwxr-xr-x root/root         0 2026-11-28 14:53 ./usr/local/bin/
+-rwxr-xr-x root/root     16096 2026-11-28 14:53 ./usr/local/bin/helloworld
+drwxr-xr-x root/root         0 2026-11-28 14:53 ./usr/share/
+drwxr-xr-x root/root         0 2026-11-28 14:53 ./usr/share/doc/
+drwxr-xr-x root/root         0 2026-11-28 14:53 ./usr/share/doc/helloworld-mohammad-kourani/
+-rw-r--r-- root/root      3867 2026-11-28 14:53 ./usr/share/doc/helloworld-mohammad-kourani/README.md
+-rw-r--r-- root/root       799 2026-11-28 14:53 ./usr/share/doc/helloworld-mohammad-kourani/user_guide.txt
+$ dpkg -i dist/helloworld_Mohammad_Kourani.deb
+(Reading database ... 45102 files and directories currently installed.)
+Preparing to unpack .../helloworld_Mohammad_Kourani.deb ...
+Unpacking helloworld-mohammad-kourani (1.0.0) over (1.0.0) ...
+Setting up helloworld-mohammad-kourani (1.0.0) ...
+$ dpkg -l helloworld-mohammad-kourani
+Desired=Unknown/Install/Remove/Purge/Hold
+| Status=Not/Inst/Conf-files/Unpacked/halF-conf/Half-inst/trig-aWait/Trig-pend
+|/ Err?=(none)/Reinst-required (Status,Err: uppercase=bad)
+||/ Name                        Version      Architecture Description
++++-===========================-============-============-===========================================
+ii  helloworld-mohammad-kourani 1.0.0        amd64        Hello World application by Mohammad Kourani
+$ helloworld
+Hello, World from Mohammad_Kourani!
+Usage: helloworld [--help | --version]
+Prints a greeting from Mohammad Kourani.
+helloworld 1.0.0
+Linux greeting, options, error exit status and documentation: PASS
+Unknown argument. Use --help for usage.
+</pre></html>
